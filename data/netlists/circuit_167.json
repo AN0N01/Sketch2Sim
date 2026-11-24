@@ -1,0 +1,43 @@
+{
+  "circuit_id": "167",
+  "drafter": "14",
+  "reference_image": "C167_D1_P1.jpg",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "R1",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "Resistor",
+      "rotation": 79.0,
+      "bbox": [
+        1600.0,
+        811.0,
+        1826.0,
+        1167.0
+      ]
+    },
+    {
+      "id": "VB1",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "Battery",
+      "rotation": 269.0,
+      "bbox": [
+        649.0,
+        855.0,
+        1084.0,
+        1267.0
+      ]
+    }
+  ],
+  "notes": ""
+}

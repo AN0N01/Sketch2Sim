@@ -1,0 +1,111 @@
+{
+  "circuit_id": "364",
+  "drafter": "31",
+  "reference_image": "C364_D1_P1.png",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "D1",
+      "type": "diode",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "D2",
+      "rotation": 179.0,
+      "bbox": [
+        2321.0,
+        197.0,
+        2541.0,
+        443.0
+      ]
+    },
+    {
+      "id": "R1",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "R1",
+      "rotation": 2.0,
+      "bbox": [
+        1049.0,
+        220.0,
+        1319.0,
+        406.0
+      ]
+    },
+    {
+      "id": "D2",
+      "type": "diode",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "D1",
+      "rotation": 355.0,
+      "bbox": [
+        1591.0,
+        244.0,
+        1709.0,
+        404.0
+      ]
+    },
+    {
+      "id": "R2",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "R2",
+      "rotation": 87.0,
+      "bbox": [
+        1912.0,
+        713.0,
+        2094.0,
+        1007.0
+      ]
+    },
+    {
+      "id": "VB1",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "V1",
+      "rotation": 270.0,
+      "bbox": [
+        144.0,
+        843.0,
+        366.0,
+        1013.0
+      ]
+    },
+    {
+      "id": "VB2",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "V2",
+      "rotation": 270.0,
+      "bbox": [
+        2714.0,
+        952.0,
+        2994.0,
+        1180.0
+      ]
+    }
+  ],
+  "notes": ""
+}

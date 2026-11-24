@@ -1,0 +1,60 @@
+{
+  "circuit_id": "136",
+  "drafter": "12",
+  "reference_image": "C136_D1_P1.jpg",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "SW1",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "Switch",
+      "rotation": 354.0,
+      "bbox": [
+        1004.0,
+        525.0,
+        1140.0,
+        599.0
+      ]
+    },
+    {
+      "id": "VB1",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "Source",
+      "rotation": 266.0,
+      "bbox": [
+        603.0,
+        656.0,
+        782.0,
+        734.0
+      ]
+    },
+    {
+      "id": "R1",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "Resistor",
+      "rotation": 94.0,
+      "bbox": [
+        1279.0,
+        715.0,
+        1322.0,
+        833.0
+      ]
+    }
+  ],
+  "notes": ""
+}

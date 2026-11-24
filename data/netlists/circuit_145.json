@@ -1,0 +1,77 @@
+{
+  "circuit_id": "145",
+  "drafter": "13",
+  "reference_image": "C145_D1_P1.jpg",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "LAMP1",
+      "type": "lamp",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "L",
+      "rotation": null,
+      "bbox": [
+        674.0,
+        703.0,
+        826.0,
+        845.0
+      ]
+    },
+    {
+      "id": "VB1",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "S1",
+      "rotation": 269.0,
+      "bbox": [
+        399.0,
+        897.0,
+        588.0,
+        967.0
+      ]
+    },
+    {
+      "id": "SW1",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "S2",
+      "rotation": null,
+      "bbox": [
+        760.0,
+        1038.0,
+        916.0,
+        1186.0
+      ]
+    },
+    {
+      "id": "SW2",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "S1",
+      "rotation": null,
+      "bbox": [
+        554.0,
+        1040.0,
+        701.0,
+        1193.0
+      ]
+    }
+  ],
+  "notes": ""
+}

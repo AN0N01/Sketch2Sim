@@ -1,0 +1,111 @@
+{
+  "circuit_id": "303",
+  "drafter": "26",
+  "reference_image": "C303_D1_P1.jpg",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "VB1",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "A",
+      "rotation": 270.0,
+      "bbox": [
+        660.0,
+        555.0,
+        822.0,
+        635.0
+      ]
+    },
+    {
+      "id": "VB2",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "F",
+      "rotation": 90.0,
+      "bbox": [
+        1450.0,
+        606.0,
+        1609.0,
+        692.0
+      ]
+    },
+    {
+      "id": "VB3",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "B",
+      "rotation": 90.0,
+      "bbox": [
+        672.0,
+        890.0,
+        796.0,
+        974.0
+      ]
+    },
+    {
+      "id": "VB4",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "E",
+      "rotation": 270.0,
+      "bbox": [
+        1421.0,
+        1080.0,
+        1586.0,
+        1168.0
+      ]
+    },
+    {
+      "id": "VB5",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "C",
+      "rotation": 270.0,
+      "bbox": [
+        649.0,
+        1245.0,
+        801.0,
+        1329.0
+      ]
+    },
+    {
+      "id": "VB6",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "D",
+      "rotation": 90.0,
+      "bbox": [
+        1382.0,
+        1410.0,
+        1571.0,
+        1508.0
+      ]
+    }
+  ],
+  "notes": ""
+}
