@@ -1,0 +1,179 @@
+{
+  "circuit_id": "13",
+  "drafter": "2",
+  "reference_image": "C13_D1_P1.jpg",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "LED1",
+      "type": "diode.light_emitting",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        1749.0,
+        67.0,
+        1997.0,
+        383.0
+      ]
+    },
+    {
+      "id": "LED2",
+      "type": "diode.light_emitting",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        2688.0,
+        73.0,
+        2938.0,
+        354.0
+      ]
+    },
+    {
+      "id": "LED3",
+      "type": "diode.light_emitting",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        2251.0,
+        88.0,
+        2499.0,
+        351.0
+      ]
+    },
+    {
+      "id": "LED4",
+      "type": "diode.light_emitting",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        1192.0,
+        155.0,
+        1400.0,
+        413.0
+      ]
+    },
+    {
+      "id": "R1",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "8.2\u03a9",
+      "rotation": 85.0,
+      "bbox": [
+        3103.0,
+        392.0,
+        3244.0,
+        833.0
+      ]
+    },
+    {
+      "id": "VD1",
+      "type": "voltage.dc",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "9V",
+      "rotation": null,
+      "bbox": [
+        669.0,
+        597.0,
+        978.0,
+        975.0
+      ]
+    },
+    {
+      "id": "SW1",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        2191.0,
+        893.0,
+        2549.0,
+        1168.0
+      ]
+    },
+    {
+      "id": "SW2",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        1635.0,
+        917.0,
+        1938.0,
+        1157.0
+      ]
+    },
+    {
+      "id": "SW3",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        2734.0,
+        917.0,
+        3027.0,
+        1139.0
+      ]
+    },
+    {
+      "id": "SW4",
+      "type": "switch",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": null,
+      "rotation": null,
+      "bbox": [
+        1065.0,
+        971.0,
+        1365.0,
+        1176.0
+      ]
+    }
+  ],
+  "notes": ""
+}

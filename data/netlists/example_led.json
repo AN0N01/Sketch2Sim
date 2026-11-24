@@ -1,0 +1,6 @@
+{"components": [
+  {"id": "VB1", "type": "voltage.battery", "nodes": ["n1", "0"], "value": "9"},
+  {"id": "R1", "type": "resistor", "nodes": ["n1", "n2"], "value": "330"},
+  {"id": "LED1", "type": "diode.light_emitting", "nodes": ["n2", "0"], "value": null},
+  {"id": "GND1", "type": "gnd", "nodes": ["0"], "value": null}
+]}

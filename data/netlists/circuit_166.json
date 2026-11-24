@@ -1,0 +1,128 @@
+{
+  "circuit_id": "166",
+  "drafter": "14",
+  "reference_image": "C166_D1_P1.jpg",
+  "convention": "Node '0' is ground. Terminal order: battery/DC source = [positive, negative]; LED/diode = [anode, cathode]; resistor/lamp/switch = either order. gnd has one terminal and is prefilled with node '0'. Fill nulls with names like 'n1','n2'.",
+  "components": [
+    {
+      "id": "R1",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "10\u03a9",
+      "rotation": 4.0,
+      "bbox": [
+        987.0,
+        710.0,
+        1297.0,
+        847.0
+      ]
+    },
+    {
+      "id": "R2",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "10\u03a9",
+      "rotation": 327.0,
+      "bbox": [
+        888.0,
+        862.0,
+        1045.0,
+        990.0
+      ]
+    },
+    {
+      "id": "R3",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "10\u03a9",
+      "rotation": 33.0,
+      "bbox": [
+        1405.0,
+        866.0,
+        1576.0,
+        983.0
+      ]
+    },
+    {
+      "id": "R4",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "10\u03a9",
+      "rotation": 336.0,
+      "bbox": [
+        1357.0,
+        1074.0,
+        1564.0,
+        1202.0
+      ]
+    },
+    {
+      "id": "R5",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "10\u03a9",
+      "rotation": 34.0,
+      "bbox": [
+        811.0,
+        1142.0,
+        975.0,
+        1272.0
+      ]
+    },
+    {
+      "id": "R6",
+      "type": "resistor",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "5\u03a9",
+      "rotation": 2.0,
+      "bbox": [
+        998.0,
+        1195.0,
+        1329.0,
+        1362.0
+      ]
+    },
+    {
+      "id": "VB1",
+      "type": "voltage.battery",
+      "nodes": [
+        null,
+        null
+      ],
+      "value": null,
+      "nearby_text": "0.4V",
+      "rotation": null,
+      "bbox": [
+        732.0,
+        1549.0,
+        838.0,
+        1749.0
+      ]
+    }
+  ],
+  "notes": ""
+}
