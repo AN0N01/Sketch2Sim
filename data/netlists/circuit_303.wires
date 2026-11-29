@@ -1,0 +1,20 @@
+# Circuit 303  (circuit_303); source photo C303_D1_P1.jpg
+# Overlay: overlays/circuit_303.png  (next to this file)
+# Components and their terminals:
+#   VB1    voltage.battery        + -
+#   VB2    voltage.battery        + -
+#   VB3    voltage.battery        + -
+#   VB4    voltage.battery        + -
+#   VB5    voltage.battery        + -
+#   VB6    voltage.battery        + -
+# Write one line per node, for example:
+#   n1: VB1.+ R1.1
+#   0:  VB1.- R1.2 GND1
+
+n1: VB1.+
+n2: VB1.- VB3.-
+n3: VB3.+ VB5.+
+n4: VB5.- VB6.+
+n5: VB6.- VB4.-
+n6: VB4.+ VB2.+
+n7: VB2.-

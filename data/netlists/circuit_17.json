@@ -8,8 +8,8 @@
       "id": "D1",
       "type": "diode",
       "nodes": [
-        null,
-        null
+        "n2",
+        "n3"
       ],
       "value": null,
       "nearby_text": "D1",
@@ -25,8 +25,8 @@
       "id": "D2",
       "type": "diode",
       "nodes": [
-        null,
-        null
+        "n2",
+        "n4"
       ],
       "value": null,
       "nearby_text": "D2",
@@ -42,8 +42,8 @@
       "id": "R1",
       "type": "resistor",
       "nodes": [
-        null,
-        null
+        "n2",
+        "n1"
       ],
       "value": null,
       "nearby_text": "U0",
@@ -59,8 +59,8 @@
       "id": "VD1",
       "type": "voltage.dc",
       "nodes": [
-        null,
-        null
+        "n1",
+        "0"
       ],
       "value": null,
       "nearby_text": "U0",

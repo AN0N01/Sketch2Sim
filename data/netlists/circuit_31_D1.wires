@@ -1,0 +1,19 @@
+# Circuit 31  (circuit_31_D1); source photo C31_D1_P1.jpg
+# Overlay: overlays/circuit_31_D1.png  (next to this file)
+# Components and their terminals:
+#   VD1    voltage.dc             + -
+#   SW1    switch                 1 2
+#   LED1   diode.light_emitting   a k
+#   R1     resistor               1 2
+#   GND1   gnd                    (write just the id, e.g. GND1)
+#   GND2   gnd                    (write just the id, e.g. GND2)
+# Write one line per node, for example:
+#   n1: VB1.+ R1.1
+#   0:  VB1.- R1.2 GND1
+
+n1: VD1.+ SW1.1
+n2: SW1.2 LED1.a
+n3: LED1.k R1.1
+0: R1.2 GND1
+vneg: VD1.- # ? DC negative not drawn, assumed ground
+0b: GND2 # ? connected to switch

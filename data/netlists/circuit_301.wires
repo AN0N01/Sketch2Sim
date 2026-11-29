@@ -1,0 +1,11 @@
+# Circuit 301  (circuit_301); source photo C301_D1_P1.jpg
+# Overlay: overlays/circuit_301.png  (next to this file)
+# Components and their terminals:
+#   VB1    voltage.battery        + -
+#   LAMP1  lamp                   1 2
+# Write one line per node, for example:
+#   n1: VB1.+ R1.1
+#   0:  VB1.- R1.2 GND1
+
+n1: VB1.+ LAMP1.1
+n2: LAMP1.2 VB1.-

@@ -1,0 +1,16 @@
+# Circuit 17  (circuit_17); source photo C-17_D1_P1.jpg
+# Overlay: overlays/circuit_17.png  (next to this file)
+# Components and their terminals:
+#   D1     diode                  a k
+#   D2     diode                  a k
+#   R1     resistor               1 2
+#   VD1    voltage.dc             + -
+# Write one line per node, for example:
+#   n1: VB1.+ R1.1
+#   0:  VB1.- R1.2 GND1
+
+n1: VD1.+ R1.2
+n2: R1.1 D1.a D2.a
+n3: D1.k
+n4: D2.k
+0: VD1.-

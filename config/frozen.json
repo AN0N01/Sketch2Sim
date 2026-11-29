@@ -1,0 +1,31 @@
+{
+  "_note": "Tracer settings for the held-out run (circuits 31, 166, 167). Change these ONLY before that run, never after looking at test results.",
+  "_dev_basis": "ink_mode lab + bridge 4 scored 39/80 on the 10 dev circuits (4,5,13,17,109,136,145,301,302,303), the best setting measured so far. If the ink-cap sweep beats it, change only ink_cap below.",
+
+  "ink_mode": "lab",
+  "ink_thr": null,
+  "ink_cap": 0.0,
+
+  "mode": "flat",
+  "thr": 0.75,
+  "bg": 31,
+  "weak": 0.0,
+  "dmin": 0.0,
+  "dark_frac": 0.0,
+  "open": 0,
+
+  "bridge": 4,
+
+  "caps": "resistor",
+  "ring": 10,
+  "pad": 3,
+  "reach": 0,
+  "speck": 0.2,
+
+  "text_mode": "hybrid",
+  "text_frac": 0.6,
+
+  "block": 41,
+  "c": 15,
+  "max_side": 1600
+}
