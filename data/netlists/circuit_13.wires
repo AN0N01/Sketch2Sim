@@ -1,0 +1,27 @@
+# Circuit 13  (circuit_13); source photo C13_D1_P1.jpg
+# Overlay: overlays/circuit_13.png  (next to this file)
+# Components and their terminals:
+#   LED1   diode.light_emitting   a k
+#   LED2   diode.light_emitting   a k
+#   LED3   diode.light_emitting   a k
+#   LED4   diode.light_emitting   a k
+#   R1     resistor               1 2
+#   VD1    voltage.dc             + -
+#   SW1    switch                 1 2
+#   SW2    switch                 1 2
+#   SW3    switch                 1 2
+#   SW4    switch                 1 2
+# Write one line per node, for example:
+#   n1: VB1.+ R1.1
+#   0:  VB1.- R1.2 GND1
+
+n1: VD1.+ LED4.a
+n2: LED4.k LED1.a
+n3: LED1.k LED3.a
+n4: LED3.k LED2.a
+n5: LED2.k R1.1
+n6: SW3.2 R1.2
+n7: SW1.2 SW3.1
+n8: SW2.2 SW1.1
+n9: SW4.2 SW2.1
+n10: VD1.- SW4.1

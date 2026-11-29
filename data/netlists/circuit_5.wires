@@ -1,0 +1,13 @@
+# Circuit 5  (circuit_5); source photo C5_D1_P1.jpg
+# Overlay: overlays/circuit_5.png  (next to this file)
+# Components and their terminals:
+#   VD1    voltage.dc             + -
+#   R1     resistor               1 2
+#   R2     resistor               1 2
+# Write one line per node, for example:
+#   n1: VB1.+ R1.1
+#   0:  VB1.- R1.2 GND1
+
+n1: VD1.+ R1.1
+n2: R1.2 R2.1
+n3: VD1.- R2.2

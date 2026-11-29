@@ -8,8 +8,8 @@
       "id": "LAMP1",
       "type": "lamp",
       "nodes": [
-        null,
-        null
+        "n1",
+        "n2"
       ],
       "value": null,
       "nearby_text": "L",
@@ -25,8 +25,8 @@
       "id": "VB1",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n1",
+        "n4"
       ],
       "value": null,
       "nearby_text": "S1",
@@ -42,8 +42,8 @@
       "id": "SW1",
       "type": "switch",
       "nodes": [
-        null,
-        null
+        "n2",
+        "n3"
       ],
       "value": null,
       "nearby_text": "S2",
@@ -59,8 +59,8 @@
       "id": "SW2",
       "type": "switch",
       "nodes": [
-        null,
-        null
+        "n3",
+        "n4"
       ],
       "value": null,
       "nearby_text": "S1",

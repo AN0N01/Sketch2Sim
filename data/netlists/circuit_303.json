@@ -8,8 +8,8 @@
       "id": "VB1",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n1",
+        "n2"
       ],
       "value": null,
       "nearby_text": "A",
@@ -25,8 +25,8 @@
       "id": "VB2",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n6",
+        "n7"
       ],
       "value": null,
       "nearby_text": "F",
@@ -42,8 +42,8 @@
       "id": "VB3",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n3",
+        "n2"
       ],
       "value": null,
       "nearby_text": "B",
@@ -59,8 +59,8 @@
       "id": "VB4",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n6",
+        "n5"
       ],
       "value": null,
       "nearby_text": "E",
@@ -76,8 +76,8 @@
       "id": "VB5",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n3",
+        "n4"
       ],
       "value": null,
       "nearby_text": "C",
@@ -93,8 +93,8 @@
       "id": "VB6",
       "type": "voltage.battery",
       "nodes": [
-        null,
-        null
+        "n4",
+        "n5"
       ],
       "value": null,
       "nearby_text": "D",
