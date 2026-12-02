@@ -83,6 +83,8 @@ key = hashlib.md5(img_bytes + f"{model_path}{cfg_path}{conf}".encode()).hexdiges
 if st.session_state.get("key") != key:                    # new photo or new settings: rebuild the editable tables
     st.session_state["key"] = key
     st.session_state["parts"], st.session_state["terms"] = dc.build_tables(results)
+    st.session_state["ver"] = 0                           # bumped when a part is added by hand, to reload the editors
+ver = st.session_state.get("ver", 0)
 
 if not results:
     st.warning("No parts were detected. Try lowering the confidence in the sidebar, or a clearer photo.")
@@ -97,7 +99,7 @@ with tab1:
         st.caption("Fix the type, type in the value (e.g. 200, 2.2k, 9), tick the box to swap the + / − (or anode / cathode) ends, "
                    "or untick 'use' to drop a wrong detection. For a switch type 'closed' or 'open'.")
         parts = editor(
-            st.session_state["parts"], key=f"parts_{key}", hide_index=True,
+            st.session_state["parts"], key=f"parts_{key}_{ver}", hide_index=True,
             disabled=["id", "detected as"],
             column_config={"type": st.column_config.SelectboxColumn("type", options=list(dc.KIND_LABEL.values()), required=True),
                            "value": st.column_config.TextColumn("value"),
@@ -106,7 +108,7 @@ with tab1:
         st.caption("Each terminal has a node number. Terminals with the same number are wired together; node 0 is ground. "
                    "Change a number to fix a wrong connection.")
         terms = editor(
-            st.session_state["terms"], key=f"terms_{key}", hide_index=True,
+            st.session_state["terms"], key=f"terms_{key}_{ver}", hide_index=True,
             disabled=["part", "terminal", "x", "y", "wire found"],
             column_config={"node": st.column_config.NumberColumn("node", step=1, min_value=0, format="%d")})
         terms["node"] = terms["node"].astype(int)
@@ -114,6 +116,22 @@ with tab1:
             miss = terms[~terms["wire found"]]
             st.warning("No wire was found at: " + ", ".join(f"part {int(r.part)} terminal {int(r.terminal)}" for r in miss.itertuples())
                        + ". Give those terminals the right node number.")
+        with st.expander("Add a part the detector missed"):
+            st.caption("Give the node numbers its two ends connect to (use the numbers shown on the photo; 0 = ground). "
+                       "For a source the first node is the + end; for an LED or diode it is the anode (the flat side of the triangle).")
+            with st.form(f"add_{key}_{ver}"):
+                c1, c2, c3, c4 = st.columns(4)
+                a_type = c1.selectbox("type", dc.ADDABLE)
+                a_val = c2.text_input("value", "", placeholder="e.g. 330, 9, 2.0, closed")
+                a_n1 = c3.number_input("+ / anode / end 1 node", min_value=0, step=1, value=1)
+                a_n2 = c4.number_input("− / cathode / end 2 node", min_value=0, step=1, value=0)
+                if st.form_submit_button("Add part"):
+                    st.session_state["parts"], st.session_state["terms"] = dc.add_part(parts, terms, a_type, a_val, int(a_n1), int(a_n2))
+                    st.session_state["ver"] = ver + 1
+                    (getattr(st, "rerun", None) or st.experimental_rerun)()
+        added = parts[parts["detected as"] == "added by hand"]
+        if len(added):
+            st.caption("Added by hand (not drawn on the photo): " + ", ".join(f"part {int(r.id)} ({r.type})" for r in added.itertuples()))
     sim, problems, names = dc.simulate(parts, terms)
     with left:
         show_image(dc.annotate(rgb, results, parts, terms, blob, None, names, show_wires),
