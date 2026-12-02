@@ -1,0 +1,6 @@
+class,expected,correct,missed,spurious,recall,precision
+diode,8,8,0,1,1.0,0.8888888888888888
+gnd,16,15,1,0,0.9375,1.0
+resistor,64,36,28,0,0.5625,1.0
+source,24,9,15,0,0.375,1.0
+switch,8,4,4,7,0.5,0.36363636363636365

@@ -1,0 +1,8 @@
+expected,detected as,count
+resistor,(not detected),22
+source,(not detected),15
+resistor,switch,5
+switch,(not detected),4
+(nothing there),switch,2
+resistor,diode,1
+gnd,(not detected),1
