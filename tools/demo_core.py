@@ -106,6 +106,24 @@ def build_tables(results):
     return pd.DataFrame(prow), pd.DataFrame(trow)
 
 
+ADDABLE = ["resistor", "source", "diode/LED", "switch"]
+
+
+def add_part(parts_df, terms_df, label, value, n1, n2):
+    """Add a part the detector missed. n1 = node of the + end / anode / end 1, n2 = node of the - end / cathode / end 2.
+    The part has no box or terminal position in the photo, so it is listed in the tables but not drawn."""
+    k = LABEL_KIND[label]
+    pid = int(parts_df["id"].max()) + 1 if len(parts_df) else 0
+    prow = {"id": pid, "detected as": "added by hand", "type": label, "value": str(value).strip() or DEFAULT_VALUE[k],
+            "swap +/- (or anode/cathode)": False, "use": True}
+    trows = [{"part": pid, "terminal": j + 1, "node": int(n), "x": float("nan"), "y": float("nan"), "wire found": True}
+             for j, n in enumerate((n1, n2))]
+    parts_out = pd.concat([parts_df, pd.DataFrame([prow])], ignore_index=True)
+    terms_out = pd.concat([terms_df, pd.DataFrame(trows)], ignore_index=True)
+    terms_out["node"] = terms_out["node"].astype(int)
+    return parts_out, terms_out
+
+
 def simulate(parts_df, terms_df):
     """Edited tables -> solver result. Returns (result dict or None, list of problems, mapping name -> part id)."""
     problems, parts, names, ground = [], [], {}, set()
@@ -147,9 +165,13 @@ def simulate(parts_df, terms_df):
     return res, problems + res["warnings"], names
 
 
+# Below these, a value is solver leakage (GMIN), not a real reading: show it as 0.
+SI_FLOOR = {"A": 1e-9, "V": 1e-6, "W": 1e-9}
+
+
 def si(x, unit):
     ax = abs(x)
-    if ax == 0:
+    if ax == 0 or ax < SI_FLOOR.get(unit, 0.0):
         return f"0 {unit}"
     for lim, f, pre in ((1, 1, ""), (1e-3, 1e3, "m"), (1e-6, 1e6, "µ"), (1e-9, 1e9, "n")):
         if ax >= lim:
