@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CGHD Dataset
+archive/
+data/yolo/
+data/yolo_preview/
+data/*.zip
+runs/

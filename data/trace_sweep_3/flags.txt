@@ -1,0 +1,1 @@
+--ink-mode lab --bridge 4 --ink-cap 0.05
